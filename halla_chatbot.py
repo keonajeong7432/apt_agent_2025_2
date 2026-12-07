@@ -62,7 +62,7 @@ for msg in st.session_state["messages"]:
             st.write(msg.content)
 
 # 7. 질문 입력 및 답변 생성
-if prompt := st.chat_input("예: 공학관 AI실습실 몇 층이야? / 김철수 교수님 방 어디야?"):
+if prompt := st.chat_input("예: AI정보보안학과 교수님 연구실이 어디야? / 이지연 교수님 연구실이 어디야?"):
     st.session_state["messages"].append(HumanMessage(content=prompt))
     with st.chat_message("user"):
         st.write(prompt)
